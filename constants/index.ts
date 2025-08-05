@@ -1,9 +1,9 @@
 // NAVIGATION
 export const NAV_LINKS = [
   { href: '/', key: 'home', label: 'Home' },
-  { href: '/', key: 'how_hilink_work', label: 'How Hilink Work?' },
-  { href: '/', key: 'services', label: 'Services' },
-  { href: '/', key: 'pricing ', label: 'Pricing ' },
+  { href: '/', key: 'how_hilink_work', label: 'How Hilink Works' },
+  { href: '/', key: 'destinations', label: 'Destinations' },
+  { href: '/', key: 'pricing', label: 'Pricing' },
   { href: '/', key: 'contact_us', label: 'Contact Us' },
 ];
 
@@ -18,64 +18,64 @@ export const PEOPLE_URL = [
 // FEATURES SECTION
 export const FEATURES = [
   {
-    title: 'Real maps can be offline',
+    title: 'Offline Adventure Maps',
     icon: '/map.svg',
-    variant: 'green',
+    variant: 'primary',
     description:
-      'We provide a solution for you to be able to use our application when climbing, yes offline maps you can use at any time there is no signal at the location',
+      'Explore the wilderness without worrying about connectivity. Our advanced offline mapping technology ensures you never lose your way, even in the most remote locations.',
   },
   {
-    title: 'Set an adventure schedule',
+    title: 'Smart Adventure Planning',
     icon: '/calendar.svg',
-    variant: 'green',
+    variant: 'secondary',
     description:
-      "Schedule an adventure with friends. On holidays, there are many interesting offers from Hilink. That way, there's no more discussion",
+      'Plan your next adventure with AI-powered recommendations. Get personalized trip suggestions, weather forecasts, and real-time trail conditions for the perfect outdoor experience.',
   },
   {
-    title: 'Technology using augment reality',
+    title: 'Augmented Reality Navigation',
     icon: '/tech.svg',
-    variant: 'green',
+    variant: 'accent',
     description:
-      'Technology uses augmented reality as a guide to your hiking trail in the forest to the top of the mountain. Already supported by the latest technology without an internet connection',
+      'Experience the future of outdoor navigation with our AR-powered trail guides. Point your camera at the landscape to see real-time information, trail markers, and safety alerts.',
   },
   {
-    title: 'Many new locations every month',
+    title: 'Global Adventure Community',
     icon: '/location.svg',
-    variant: 'orange',
+    variant: 'success',
     description:
-      'Lots of new locations every month, because we have a worldwide community of climbers who share their best experiences with climbing',
+      'Join millions of adventurers worldwide. Discover hidden gems, share your experiences, and connect with like-minded explorers in our thriving global community.',
   },
 ];
 
 // FOOTER SECTION
 export const FOOTER_LINKS = [
   {
-    title: 'Learn More',
+    title: 'Discover',
     links: [
       'About Hilink',
       'Press Releases',
-      'Environment',
-      'Jobs',
+      'Sustainability',
+      'Careers',
       'Privacy Policy',
       'Contact Us',
     ],
   },
   {
-    title: 'Our Community',
-    links: ['Climbing xixixi', 'Hiking hilink', 'Hilink kinthill'],
+    title: 'Adventure Community',
+    links: ['Mountain Climbing', 'Hiking Trails', 'Camping Spots', 'Water Sports'],
   },
 ];
 
 export const FOOTER_CONTACT_INFO = {
-  title: 'Contact Us',
+  title: 'Get In Touch',
   links: [
-    { label: 'Admin Officer', value: '123-456-7890' },
-    { label: 'Email Officer', value: 'hilink@akinthil.com' },
+    { label: 'Support Team', value: '+1 (555) 123-4567' },
+    { label: 'Email Us', value: 'hello@hilink.com' },
   ],
 };
 
 export const SOCIALS = {
-  title: 'Social',
+  title: 'Follow Us',
   links: [
     '/facebook.svg',
     '/instagram.svg',
